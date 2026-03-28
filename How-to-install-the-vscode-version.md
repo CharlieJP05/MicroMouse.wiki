@@ -13,6 +13,9 @@
 - add live vars toe the live watch tab - only works with the given launch json settings
 - can add breakpoints et al
 
+# linux specifics:
+## mx
+- get teh mx .zip for linux and unzip iut and run the script
 
 launch.json > .vscode/
 ```
